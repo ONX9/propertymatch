@@ -1,0 +1,6 @@
+.venv/
+Backend/.env
+Backend/inquiries.json
+Backend/__pycache__/
+frontend/node_modules/
+frontend/dist/
